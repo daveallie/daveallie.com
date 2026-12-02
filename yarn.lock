@@ -45,11 +45,11 @@ __metadata:
   linkType: hard
 
 "@aws-sdk/client-dynamodb@npm:^3.0.0":
-  version: 3.1181.0
-  resolution: "@aws-sdk/client-dynamodb@npm:3.1181.0"
+  version: 3.1182.0
+  resolution: "@aws-sdk/client-dynamodb@npm:3.1182.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
-    "@aws-sdk/credential-provider-node": "npm:^3.972.99"
+    "@aws-sdk/credential-provider-node": "npm:^3.972.100"
     "@aws-sdk/dynamodb-codec": "npm:^3.973.61"
     "@aws-sdk/middleware-endpoint-discovery": "npm:^3.972.40"
     "@aws-sdk/types": "npm:^3.975.1"
@@ -58,7 +58,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/fe0c2bce0f276fc7988b5fc3a57c66152d06982efe1db6cc71e267b2be7d091a506c301db2d926d346768c1c2d3c156a1e9bb92c86ea78a8a8bf8330a09c0b64
+  checksum: 10/bed4a86fe287f7f74b6f263da33068072eae8b2c0a3872c19969ec27d51dbf1cbb27ded261715d524a74a0d261243354275f25e9faf99a958585ac89b9cfbae1
   languageName: node
   linkType: hard
 
@@ -91,9 +91,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/credential-provider-http@npm:^3.972.88":
-  version: 3.972.88
-  resolution: "@aws-sdk/credential-provider-http@npm:3.972.88"
+"@aws-sdk/credential-provider-http@npm:^3.972.89":
+  version: 3.972.89
+  resolution: "@aws-sdk/credential-provider-http@npm:3.972.89"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/types": "npm:^3.975.1"
@@ -102,17 +102,17 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/623aae79b27b5e6891a6b9279da9cd53c53ca2b70f473e906c7a118eedccc3963657039726fb2415a4e698bc42878c6a5ef4b7ad79d411f936f1e3541dc62c28
+  checksum: 10/48fab820d9ea714369b8f2c699e713de8991375295b95b0060b7b8068c241dcb629d108d6677fb740ec0a89a14db3add941d35146fb481b1ee4884330fe69af6
   languageName: node
   linkType: hard
 
-"@aws-sdk/credential-provider-ini@npm:^3.973.32":
-  version: 3.973.32
-  resolution: "@aws-sdk/credential-provider-ini@npm:3.973.32"
+"@aws-sdk/credential-provider-ini@npm:^3.973.33":
+  version: 3.973.33
+  resolution: "@aws-sdk/credential-provider-ini@npm:3.973.33"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/credential-provider-env": "npm:^3.972.86"
-    "@aws-sdk/credential-provider-http": "npm:^3.972.88"
+    "@aws-sdk/credential-provider-http": "npm:^3.972.89"
     "@aws-sdk/credential-provider-login": "npm:^3.972.94"
     "@aws-sdk/credential-provider-process": "npm:^3.972.86"
     "@aws-sdk/credential-provider-sso": "npm:^3.973.30"
@@ -123,7 +123,7 @@ __metadata:
     "@smithy/credential-provider-imds": "npm:^4.5.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/da0bf38772b98a16a422919a5aedd1f7e2710998feb55312659d02b78c404ce6093d9bc564121e158c92c3ca50b3e228fff8c93de59b107143e6a5bc408821f3
+  checksum: 10/7100d84d2d39c45b789154377bb8c5e7dd12bd20ba2de6a582c8824be40d5d970a40d56ffc76e8b2133787eab955db76a258d2c0371afd386d8392d2be73ee46
   languageName: node
   linkType: hard
 
@@ -141,13 +141,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/credential-provider-node@npm:^3.972.99":
-  version: 3.972.99
-  resolution: "@aws-sdk/credential-provider-node@npm:3.972.99"
+"@aws-sdk/credential-provider-node@npm:^3.972.100":
+  version: 3.972.100
+  resolution: "@aws-sdk/credential-provider-node@npm:3.972.100"
   dependencies:
     "@aws-sdk/credential-provider-env": "npm:^3.972.86"
-    "@aws-sdk/credential-provider-http": "npm:^3.972.88"
-    "@aws-sdk/credential-provider-ini": "npm:^3.973.32"
+    "@aws-sdk/credential-provider-http": "npm:^3.972.89"
+    "@aws-sdk/credential-provider-ini": "npm:^3.973.33"
     "@aws-sdk/credential-provider-process": "npm:^3.972.86"
     "@aws-sdk/credential-provider-sso": "npm:^3.973.30"
     "@aws-sdk/credential-provider-web-identity": "npm:^3.972.92"
@@ -156,7 +156,7 @@ __metadata:
     "@smithy/credential-provider-imds": "npm:^4.5.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/84f23ee7809fd71d10a077c81c3aec7bff9a430c60daa1f9ce0c4fb68200e4738d508bf7fc5c5f8105cb20420816fd1c2cbc954774023554c117677e1bee25ac
+  checksum: 10/eba6b5ab885eaa560ef76d422d95a8e5eefa27c70830d09148ee8f54afbe02cc574c8a6521c12fcd94c7c77acc246e396ec55c0ca25d497944eb85387cc0bb71
   languageName: node
   linkType: hard
 
