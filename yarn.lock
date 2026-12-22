@@ -45,8 +45,8 @@ __metadata:
   linkType: hard
 
 "@aws-sdk/client-dynamodb@npm:^3.0.0":
-  version: 3.1193.0
-  resolution: "@aws-sdk/client-dynamodb@npm:3.1193.0"
+  version: 3.1194.0
+  resolution: "@aws-sdk/client-dynamodb@npm:3.1194.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.982.2"
     "@aws-sdk/credential-provider-node": "npm:^3.973.2"
@@ -58,7 +58,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/9dea3c60085e7c8e1ab5bf07ab25e3555cd3a0357fb2993ed1f7ad1195085b751b807f98d5065d2fb3b0a10b3dd4d8d5290540d7599ecbe13b856c31672d24c4
+  checksum: 10/bfa856821a63bcec132ffe38983a77fc1647aba64222467a93bef31f0a87d777aaf060c16954b789e3ffe6486e4a9ad6a5dbbcda16be028c4d89c2940f542836
   languageName: node
   linkType: hard
 
